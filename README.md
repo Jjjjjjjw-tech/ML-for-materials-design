@@ -39,7 +39,7 @@ Video lectures from a previous iteration of this course are available at:
 ### Contact and feedback
 For questions and feedback, please contact:  
 *Dr. Sid Kumar*  
-*Assistant Professor*  
+*Associate Professor*  
 *Delft University of Technology*  
 *Sid.Kumar@tudelft.nl*
 
